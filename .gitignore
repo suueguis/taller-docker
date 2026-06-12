@@ -1,0 +1,20 @@
+# --- Archivos del sistema operativo (Windows / Mac) ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# --- Configuracion de editores / IDE ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Archivos temporales ---
+*.tmp
+*.log
+
+# NOTA IMPORTANTE:
+# La carpeta imagenes_evidencia/ NO se ignora a proposito,
+# porque son las capturas que sirven como evidencia del taller.
